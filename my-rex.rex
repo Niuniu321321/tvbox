@@ -1,13 +1,7 @@
 {
   "title": "我的 Rex 合集",
-  "description": "AVDB + 4KMP + 腾讯4K + 影探4K + 懂片帝 + 枫叶4K + 瓜子影视 + 可可影视 + 低端影视，一次导入 9 个模块",
+  "description": "4KMP + 腾讯4K + 影探4K + 懂片帝 + 枫叶4K + 瓜子影视 + 可可影视 + 低端影视，一次导入 8 个模块",
   "widgets": [
-    {
-      "id": "avdb.rex",
-      "title": "AVDB",
-      "version": "1.0.0",
-      "url": "https://raw.githubusercontent.com/Niuniu321321/tvbox/main/avdb-rex.js"
-    },
     {
       "id": "4kmp.rex",
       "title": "4KMP",
