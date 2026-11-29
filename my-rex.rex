@@ -1,6 +1,6 @@
 {
   "title": "我的 Rex 合集",
-  "description": "4KMP + 腾讯4K + 影探4K + 懂片帝 + 枫叶4K + 瓜子影视 + 可可影视 + 低端影视，一次导入 8 个模块",
+  "description": "4KMP + 腾讯4K + 影探4K + 懂片帝 + 枫叶4K + 瓜子影视 + 可可影视 + 低端影视 + LIBVIO + 片库4K + 骚火影视 + 剧OK + 红果短剧，一次导入 13 个模块",
   "widgets": [
     {
       "id": "4kmp.rex",
@@ -70,6 +70,51 @@
       "title": "低端影视",
       "version": "1.0.0",
       "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/diduan-rex.js",
+      "description": "",
+      "requiredVersion": "0.0.7",
+      "author": ""
+    },
+    {
+      "id": "libvio.rex",
+      "title": "LIBVIO",
+      "version": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/libvio-rex.js",
+      "description": "",
+      "requiredVersion": "0.0.7",
+      "author": ""
+    },
+    {
+      "id": "pianku4k.rex",
+      "title": "片库4K",
+      "version": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/pianku4k-rex.js",
+      "description": "",
+      "requiredVersion": "0.0.7",
+      "author": ""
+    },
+    {
+      "id": "saohuo.rex",
+      "title": "骚火影视",
+      "version": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/saohuo-rex.js",
+      "description": "",
+      "requiredVersion": "0.0.7",
+      "author": ""
+    },
+    {
+      "id": "juok3.rex",
+      "title": "剧OK",
+      "version": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/juok3-rex.js",
+      "description": "",
+      "requiredVersion": "0.0.7",
+      "author": ""
+    },
+    {
+      "id": "hongguo.rex",
+      "title": "红果短剧",
+      "version": "1.0.0",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/hongguo-rex.js",
       "description": "",
       "requiredVersion": "0.0.7",
       "author": ""
