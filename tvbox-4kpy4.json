@@ -1,0 +1,34 @@
+{
+  "sites": [
+    {
+      "key": "hetun",
+      "name": "河豚",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/hetun.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "juzi4k",
+      "name": "橘汁4K",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/juzi4k.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    },
+    {
+      "key": "gulu",
+      "name": "咕噜咕噜",
+      "type": 3,
+      "api": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/gulu.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {}
+    }
+  ]
+}
