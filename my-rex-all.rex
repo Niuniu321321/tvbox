@@ -1,6 +1,7 @@
 {
   "title": "我的 Rex 合集",
-  "description": "自写 13 个 + CatPaw 20 个 + Makka 24 个 + 聚合实时榜单 1 个，一次导入 58 个模块",
+  "description": "58 个模块",
+  "icon": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/icon.png",
   "widgets": [
     {
       "id": "4kmp.rex",
