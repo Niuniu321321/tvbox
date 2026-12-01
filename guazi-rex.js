@@ -165,6 +165,7 @@ var WidgetMetadata = {
     }
   ],
   search: {
+    id: "search-guazi",
     title: "搜索瓜子影视",
     functionName: "search",
     type: "video"

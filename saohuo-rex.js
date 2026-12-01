@@ -95,7 +95,7 @@ var WidgetMetadata = {
     }
   ],
   search: {
-    id: "search", title: "搜索", functionName: "search",
+    id: "search-saohuo", title: "搜索", functionName: "search",
     params: [{ name: "page", title: "页码", type: "page" }]
   }
 };

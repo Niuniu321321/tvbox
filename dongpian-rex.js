@@ -123,7 +123,7 @@ var WidgetMetadata = {
     }
   ],
   search: {
-    id: "search",
+    id: "search-dongpian",
     title: "搜索",
     functionName: "search",
     params: [

@@ -112,6 +112,7 @@ var WidgetMetadata = {
     }
   ],
   search: {
+    id: "search-diduan",
     title: "搜索低端影视",
     functionName: "search",
     type: "video"

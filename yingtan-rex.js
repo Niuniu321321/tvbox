@@ -172,6 +172,7 @@ var WidgetMetadata = {
     }
   ],
   search: {
+    id: "search-yingtan",
     title: "搜索 影探4K",
     functionName: "search",
     type: "video",

@@ -131,7 +131,7 @@ var WidgetMetadata = {
         { name: "page", title: "页码", type: "page" } ] },
     { id: "loadResource", title: "播放资源", functionName: "loadResource", type: "stream" }
   ],
-  search: { id: "search", title: "搜索", functionName: "search",
+  search: { id: "search-libvio", title: "搜索", functionName: "search",
     params: [{ name: "page", title: "页码", type: "page" }] }
 };
 

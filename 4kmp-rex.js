@@ -154,6 +154,7 @@ var WidgetMetadata = {
     }
   ],
   search: {
+    id: "search-4kmp",
     title: "搜索 4KMP",
     functionName: "search",
     type: "video"

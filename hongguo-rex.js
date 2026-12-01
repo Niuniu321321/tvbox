@@ -131,7 +131,7 @@ var WidgetMetadata = {
     }
   ],
   search: {
-    id: "search",
+    id: "search-hongguo",
     title: "搜索",
     functionName: "search",
     params: [{ name: "page", title: "页码", type: "page" }]

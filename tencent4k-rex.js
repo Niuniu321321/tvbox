@@ -108,6 +108,7 @@ var WidgetMetadata = {
     }
   ],
   search: {
+    id: "search-tencent4k",
     title: "搜索腾讯视频",
     functionName: "search",
     type: "video"

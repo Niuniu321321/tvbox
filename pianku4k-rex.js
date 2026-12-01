@@ -31,7 +31,7 @@ var WidgetMetadata = {
     { id: "loadResource", title: "播放线路", functionName: "loadResource", type: "stream" }
   ],
   search: {
-    id: "search",
+    id: "search-pianku4k",
     title: "搜索",
     functionName: "search",
     params: [{ name: "page", title: "页码", type: "page" }]

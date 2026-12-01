@@ -43,7 +43,7 @@ var WidgetMetadata = {
     { id: "anime", title: "最新动漫", functionName: "loadAnimeList", params: [{ name: "page", title: "页码", type: "page" }] },
     { id: "loadResource", title: "播放资源", functionName: "loadResource", type: "stream" }
   ],
-  search: { id: "search", title: "搜索", functionName: "search", params: [{ name: "page", title: "页码", type: "page" }] }
+  search: { id: "search-juok3", title: "搜索", functionName: "search", params: [{ name: "page", title: "页码", type: "page" }] }
 };
 
 var HOST = "https://juok3.top";

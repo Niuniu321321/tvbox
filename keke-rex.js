@@ -220,6 +220,7 @@ var WidgetMetadata = {
     }
   ],
   search: {
+    id: "search-keke",
     title: "搜索可可影视",
     functionName: "search",
     type: "video"
