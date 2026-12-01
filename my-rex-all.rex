@@ -298,6 +298,258 @@
       "version": "2.2.11",
       "author": "",
       "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/catpaw/4bab2c08-e090-4753-a180-8c4d9125e1c6.js"
+    },
+    {
+      "id": "06ee943c-b6b4-4e9c-832d-96154e69c959",
+      "title": "玛卡巴卡聚合",
+      "description": "动漫影集综艺一网打尽",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/06ee943c-b6b4-4e9c-832d-96154e69c959.js"
+    },
+    {
+      "id": "1ce5db58-0366-499b-9560-562d9401281f",
+      "title": "腾讯视频",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/1ce5db58-0366-499b-9560-562d9401281f.js"
+    },
+    {
+      "id": "244ceaa5-1c2f-4048-b93b-9d802752e0b1",
+      "title": "极速弹幕",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.3.4",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/244ceaa5-1c2f-4048-b93b-9d802752e0b1.js"
+    },
+    {
+      "id": "27e4c794-3a83-44fb-9d11-094cab577875",
+      "title": "欧美风向标",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.1.5",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/27e4c794-3a83-44fb-9d11-094cab577875.js"
+    },
+    {
+      "id": "48993bf9-3321-4adf-b63e-40e458d7b8b9",
+      "title": "骨朵热度榜",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.1",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/48993bf9-3321-4adf-b63e-40e458d7b8b9.js"
+    },
+    {
+      "id": "5c133580-3860-46b9-945d-225c364e1f51",
+      "title": "影迷宝藏",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.5",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/5c133580-3860-46b9-945d-225c364e1f51.js"
+    },
+    {
+      "id": "89c8f1ee-d1ad-45f0-b7c3-0ee4ff9b1b51",
+      "title": "芒果TV",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/89c8f1ee-d1ad-45f0-b7c3-0ee4ff9b1b51.js"
+    },
+    {
+      "id": "anime_omni_fix_pro_rex",
+      "title": "二次元全境聚合",
+      "description": "一站式聚合多平台动漫榜单。",
+      "requiredVersion": "0.0.1",
+      "version": "2.5.0",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/anime_omni_fix_pro_rex.js"
+    },
+    {
+      "id": "assrt.subtitle.makka",
+      "title": "ASSRT 字幕",
+      "description": "基于 assrt.net 的字幕搜索 - 注册后配置 API Token 使用",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/assrt.subtitle.makka.js"
+    },
+    {
+      "id": "bae6c9f3-dea7-4294-832f-4745fde8378c",
+      "title": "MkAnime",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/bae6c9f3-dea7-4294-832f-4745fde8378c.js"
+    },
+    {
+      "id": "c5791fc3-6e2a-47cf-9ee8-a3edbefe4968",
+      "title": "zyplay",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/c5791fc3-6e2a-47cf-9ee8-a3edbefe4968.js"
+    },
+    {
+      "id": "dd008d40-0425-4e3d-a461-58c3c3ced9de",
+      "title": "优酷",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/dd008d40-0425-4e3d-a461-58c3c3ced9de.js"
+    },
+    {
+      "id": "df79bbcd-ffbd-4531-963d-edde811221a0",
+      "title": "流媒体·独家原创",
+      "description": "各流媒体平台自制内容",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.6",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/df79bbcd-ffbd-4531-963d-edde811221a0.js"
+    },
+    {
+      "id": "discover_hub_ultimate",
+      "title": "探索发现 | 惊喜推荐",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.6",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/discover_hub_ultimate.js"
+    },
+    {
+      "id": "fef8f756-b804-42b4-b118-810f64af79b6",
+      "title": "爱奇艺",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.0",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/fef8f756-b804-42b4-b118-810f64af79b6.js"
+    },
+    {
+      "id": "forward.combined.media.lists",
+      "title": "影视榜单",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.3.6",
+      "author": "阿米诺斯",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/forward.combined.media.lists.js"
+    },
+    {
+      "id": "global_series_makka_rex",
+      "title": "全球影视专区",
+      "description": "自由切换全球十几个国家与地区，探索纯正的本土电影与剧集",
+      "requiredVersion": "0.0.1",
+      "version": "2.1.1",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/global_series_makka_rex.js"
+    },
+    {
+      "id": "global_tv_calendar_ultimate",
+      "title": "全球追剧时刻表",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "2.1.3",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/global_tv_calendar_ultimate.js"
+    },
+    {
+      "id": "makka_global_networks",
+      "title": "全球影视平台ALL IN ONE",
+      "description": "全网最全的频道聚合：覆盖爱优腾、网飞、HBO、韩国tvN及各大卫视",
+      "requiredVersion": "0.0.1",
+      "version": "1.2.5",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/makka_global_networks.js"
+    },
+    {
+      "id": "makkapakka_hub_list_2.0",
+      "title": "平台剧场",
+      "description": "各個平臺劇場和豆瓣熱榜",
+      "requiredVersion": "0.0.1",
+      "version": "2.2.3",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/makkapakka_hub_list_2.0.js"
+    },
+    {
+      "id": "movie_ultimate_makka_v2",
+      "title": "全能电影榜",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.4.0",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/movie_ultimate_makka_v2.js"
+    },
+    {
+      "id": "rex.danmu.makka",
+      "title": "弹幕",
+      "description": "弹幕搜索：多源自定义、颜色重写、屏蔽词、搜索结果屏蔽、繁简互转、数量上限",
+      "requiredVersion": "0.0.2",
+      "version": "1.0.5",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/rex.danmu.makka.js"
+    },
+    {
+      "id": "super_ultime_media_hub_makka",
+      "title": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖·终极聚合",
+      "description": "动漫、影剧、综艺、流行风向与平台分流一网打尽",
+      "requiredVersion": "0.0.1",
+      "version": "1.3.0",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/super_ultime_media_hub_makka.js"
+    },
+    {
+      "id": "tmdb_upcoming_center_makka",
+      "title": "即将上映与热映榜",
+      "description": "",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.1",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/tmdb_upcoming_center_makka.js"
+    },
+    {
+      "id": "trakt_personal_key",
+      "title": "Trak 追剧日历 免key版",
+      "description": "内置 Key 版：只需填写用户名即可使用。显示追剧日历、待看、收藏及历史记录",
+      "requiredVersion": "0.0.1",
+      "version": "1.1.9",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/trakt_personal_key.js"
+    },
+    {
+      "id": "variety_hub_ultimate_v4_fix",
+      "title": "全球综艺追更热度榜",
+      "description": "综艺更新时间表，热度榜",
+      "requiredVersion": "0.0.1",
+      "version": "2.0.4",
+      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/variety_hub_ultimate_v4_fix.js"
+    },
+    {
+      "id": "zhuijurili",
+      "title": "追剧日历",
+      "description": "追剧日历(今/明日播出、周历、各项榜单、今日推荐)",
+      "requiredVersion": "0.0.1",
+      "version": "1.0.4",
+      "author": "logvar",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/zhuijurili.js"
+    },
+    {
+      "id": "https://t.me/Nzmgs?rev=20260726b",
+      "title": "聚合实时榜单",
+      "description": "聚合各平台实时榜单数据",
+      "requiredVersion": "0.0.1",
+      "version": "1.4.4",
+      "author": "TG@ZenMoFiShi",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/forward_rank.js"
     }
   ]
 }
