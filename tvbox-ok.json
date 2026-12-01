@@ -933,6 +933,16 @@
       "filterable": 1
     },
     {
+      "key": "LG_cctv",
+      "name": "央视网",
+      "type": 3,
+      "api": "csp_Cctv",
+      "group": "纪录片/电视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "LG_jijiu",
       "name": "急救知识",
       "type": 3,
@@ -947,6 +957,16 @@
       "name": "糖豆舞蹈",
       "type": 3,
       "api": "csp_TangDou",
+      "group": "综合影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "LG_chabeihu",
+      "name": "茶杯狐",
+      "type": 3,
+      "api": "csp_ChaBeiHu",
       "group": "综合影视",
       "searchable": 1,
       "quickSearch": 1,
