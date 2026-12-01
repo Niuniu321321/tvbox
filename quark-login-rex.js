@@ -11,7 +11,7 @@ var WidgetMetadata = {
   title: "夸克扫码登录",
   description: "扫码登录夸克网盘，凭证存到模块里，供盘搜模块共用。不用贴 token，不用贴 cookie。",
   author: "Muse",
-  version: "1.0.0",
+  version: "1.0.1",
   requiredVersion: "0.0.7",
   contentType: "video",
   detailCacheDuration: 0,
@@ -45,7 +45,7 @@ var QUARK_V = "1.2";
 // 是为了让离线测试能命中 fixture。服务器只把它当流水号，不校验唯一性。
 var QUARK_REQUEST_ID = "a1b2c3d4-e5f6-4a7b-8c9d-e0f1a2b3c4d5";
 var QUARK_QR_BASE = "https://su.quark.cn/4_eMHBJ";
-var QUARK_QR_IMG = "https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=8&data=";
+var QUARK_QR_IMG = "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=8&data=";
 var QUARK_DRIVE_PC = "https://drive-pc.quark.cn/1/clouddrive";
 var QUARK_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36";
 var QUARK_DRIVE_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) quark-cloud-drive/2.5.20 Chrome/100.0.4896.160 Electron/18.3.5.4-b478491100 Safari/537.36 Channel/pckk_other_ch";
@@ -85,7 +85,7 @@ function quarkQrImgUrl(qrUrl) {
 }
 
 function quarkScanTip() {
-  return "用另一台手机打开夸克 App，扫上面这个二维码；扫完回到这里，点“我已扫码，点此完成”。同一部手机扫不了自己的屏幕，可以把二维码保存到相册，再到夸克 App 里从相册扫。";
+  return "点一下这张卡片，详情页里的二维码更大，对着大的扫；用夸克 App 里面的扫一扫，不要用手机相机；二维码 5 分钟内有效，超时重新点“扫码登录”拿新的。同一部手机扫不了自己的屏幕，可以把二维码保存到相册，再到夸克 App 里从相册扫。";
 }
 
 function quarkReadPending() {
