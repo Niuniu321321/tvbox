@@ -5,13 +5,15 @@
 // 已在 2026-11-30 实测：拿 token、轮询等待状态都通。
 // 注意：最后一步换凭证要从返回头里读 Set-Cookie，
 // 如果 Rex 不返回这一步的头，登录会在这里失败，届时看报错再想办法。
+// 1.0.2：二维码链接去掉界面参数、纠错等级提高，码更稀疏更好扫；
+// 去掉状态卡片的空配图（之前会显示“暂时无法加载”）。
 
 var WidgetMetadata = {
   id: "quark.login",
   title: "夸克扫码登录",
   description: "扫码登录夸克网盘，凭证存到模块里，供盘搜模块共用。不用贴 token，不用贴 cookie。",
   author: "Muse",
-  version: "1.0.1",
+  version: "1.0.2",
   requiredVersion: "0.0.7",
   contentType: "video",
   detailCacheDuration: 0,
@@ -45,7 +47,7 @@ var QUARK_V = "1.2";
 // 是为了让离线测试能命中 fixture。服务器只把它当流水号，不校验唯一性。
 var QUARK_REQUEST_ID = "a1b2c3d4-e5f6-4a7b-8c9d-e0f1a2b3c4d5";
 var QUARK_QR_BASE = "https://su.quark.cn/4_eMHBJ";
-var QUARK_QR_IMG = "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=8&data=";
+var QUARK_QR_IMG = "https://api.qrserver.com/v1/create-qr-code/?size=600x600&margin=16&ecc=M&data=";
 var QUARK_DRIVE_PC = "https://drive-pc.quark.cn/1/clouddrive";
 var QUARK_UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36";
 var QUARK_DRIVE_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) quark-cloud-drive/2.5.20 Chrome/100.0.4896.160 Electron/18.3.5.4-b478491100 Safari/537.36 Channel/pckk_other_ch";
@@ -73,11 +75,12 @@ function quarkJson(r) {
 }
 
 function quarkBuildQrUrl(token) {
-  var biz = "S:custom|OPT:SAREA@0|OPT:IMMERSIVE@1|OPT:BACK_BTN_STYLE@0";
+  // 只留登录必需的三个参数。uc_biz_str 只是登录页的界面样式参数
+  // （SAREA/IMMERSIVE/BACK_BTN_STYLE），不要它链接更短、二维码更稀疏，
+  // 对着屏幕更好扫；登录本身只认 token/client_id/ssb。
   return QUARK_QR_BASE + "?token=" + quarkEncode(token)
     + "&client_id=" + QUARK_CLIENT_ID
-    + "&ssb=weblogin&uc_param_str="
-    + "&uc_biz_str=" + quarkEncode(biz);
+    + "&ssb=weblogin";
 }
 
 function quarkQrImgUrl(qrUrl) {
@@ -85,7 +88,7 @@ function quarkQrImgUrl(qrUrl) {
 }
 
 function quarkScanTip() {
-  return "点一下这张卡片，详情页里的二维码更大，对着大的扫；用夸克 App 里面的扫一扫，不要用手机相机；二维码 5 分钟内有效，超时重新点“扫码登录”拿新的。同一部手机扫不了自己的屏幕，可以把二维码保存到相册，再到夸克 App 里从相册扫。";
+  return "点一下这张卡片，详情页里的二维码更大，对着大的扫；用夸克 App 里面的扫一扫，不要用手机相机；二维码 5 分钟内有效，拿了新码马上扫，别拖。同一部手机扫不了自己的屏幕：用平板截屏（不要拍照，拍照有摩尔纹），原图发到手机上，再到夸克 App 里从相册扫。";
 }
 
 function quarkReadPending() {
@@ -181,7 +184,6 @@ function quarkStatusItem(id, title, subtitle, description) {
     id: id,
     type: "url",
     title: title,
-    posterPath: "",
     subtitle: subtitle,
     description: description,
     link: "https://pan.quark.cn/"
@@ -243,7 +245,6 @@ async function loadDetail(link) {
       id: "quark-status",
       type: "url",
       title: "夸克登录状态",
-      posterPath: "",
       subtitle: cookie ? "已登录" : "未登录",
       description: desc,
       link: link,
