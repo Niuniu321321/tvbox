@@ -1,6 +1,7 @@
 {
   "title": "我的 Rex 合集（自写 13 个）",
   "description": "4KMP + 腾讯4K + 影探4K + 懂片帝 + 枫叶4K + 瓜子影视 + 可可影视 + 低端影视 + LIBVIO + 片库4K + 骚火影视 + 剧OK + 红果短剧",
+  "icon": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/icon.png",
   "widgets": [
     {
       "id": "4kmp.rex",
