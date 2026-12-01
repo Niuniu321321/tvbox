@@ -142,7 +142,7 @@
       "id": "forward.combined.media.lists",
       "title": "影视榜单",
       "description": "",
-      "requiredVersion": "0.0.1",
+      "requiredVersion": "0.0.2",
       "version": "1.3.6",
       "author": "阿米诺斯",
       "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/forward.combined.media.lists.js"
@@ -203,7 +203,7 @@
     },
     {
       "id": "trakt_personal_key",
-      "title": "Trak 追剧日历 免key版",
+      "title": "Trakt 追剧日历 免key版",
       "description": "内置 Key 版：只需填写用户名即可使用。显示追剧日历、待看、收藏及历史记录",
       "requiredVersion": "0.0.1",
       "version": "1.1.9",
@@ -221,7 +221,7 @@
     },
     {
       "id": "zhuijurili",
-      "title": "追剧日历",
+      "title": "追剧日历(今/明日播出、周历、各项榜单、今日推荐)",
       "description": "追剧日历(今/明日播出、周历、各项榜单、今日推荐)",
       "requiredVersion": "0.0.1",
       "version": "1.0.4",
