@@ -1,6 +1,6 @@
 {
   "title": "我的 Rex 合集",
-  "description": "4KMP + 腾讯4K + 影探4K + 懂片帝 + 枫叶4K + 瓜子影视 + 可可影视 + 低端影视 + LIBVIO + 片库4K + 骚火影视 + 剧OK + 红果短剧，一次导入 13 个模块",
+  "description": "自写 13 个 + CatPaw 20 个 + Makka 25 个 + 聚合实时榜单 1 个，一次导入 59 个模块",
   "widgets": [
     {
       "id": "4kmp.rex",
@@ -300,15 +300,6 @@
       "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/catpaw/4bab2c08-e090-4753-a180-8c4d9125e1c6.js"
     },
     {
-      "id": "06ee943c-b6b4-4e9c-832d-96154e69c959",
-      "title": "玛卡巴卡聚合",
-      "description": "动漫影集综艺一网打尽",
-      "requiredVersion": "0.0.1",
-      "version": "1.0.0",
-      "author": "",
-      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/06ee943c-b6b4-4e9c-832d-96154e69c959.js"
-    },
-    {
       "id": "1ce5db58-0366-499b-9560-562d9401281f",
       "title": "腾讯视频",
       "description": "",
@@ -361,15 +352,6 @@
       "version": "1.0.0",
       "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
       "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/89c8f1ee-d1ad-45f0-b7c3-0ee4ff9b1b51.js"
-    },
-    {
-      "id": "anime_omni_fix_pro_rex",
-      "title": "二次元全境聚合",
-      "description": "一站式聚合多平台动漫榜单。",
-      "requiredVersion": "0.0.1",
-      "version": "2.5.0",
-      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
-      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/anime_omni_fix_pro_rex.js"
     },
     {
       "id": "assrt.subtitle.makka",
