@@ -1,6 +1,6 @@
 {
   "title": "我的 Rex 合集",
-  "description": "自写 13 个 + CatPaw 20 个 + Makka 25 个 + 聚合实时榜单 1 个，一次导入 59 个模块",
+  "description": "自写 13 个 + CatPaw 20 个 + Makka 24 个 + 聚合实时榜单 1 个，一次导入 58 个模块",
   "widgets": [
     {
       "id": "4kmp.rex",
@@ -451,15 +451,6 @@
       "version": "1.2.5",
       "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
       "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/makka_global_networks.js"
-    },
-    {
-      "id": "makkapakka_hub_list_2.0",
-      "title": "平台剧场",
-      "description": "各個平臺劇場和豆瓣熱榜",
-      "requiredVersion": "0.0.1",
-      "version": "2.2.3",
-      "author": "𝙈𝙖𝙠𝙠𝙖𝙋𝙖𝙠𝙠𝙖",
-      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/makka/makkapakka_hub_list_2.0.js"
     },
     {
       "id": "movie_ultimate_makka_v2",
