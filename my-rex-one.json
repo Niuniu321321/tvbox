@@ -1,0 +1,16 @@
+{
+  "title": "测试合集",
+  "description": "只有一个 4KMP 模块，用于测试合集导入",
+  "icon": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/icon.png",
+  "widgets": [
+    {
+      "id": "4kmp.rex",
+      "title": "4KMP",
+      "description": "",
+      "requiredVersion": "0.0.7",
+      "version": "1.0.0",
+      "author": "",
+      "url": "https://cdn.jsdelivr.net/gh/Niuniu321321/tvbox@main/4kmp-rex.js"
+    }
+  ]
+}
