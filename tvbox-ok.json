@@ -746,6 +746,16 @@
       "filterable": 1
     },
     {
+      "key": "LG_fourkmp",
+      "name": "龍哥┃4KMP",
+      "type": 3,
+      "api": "csp_FourKMP",
+      "group": "4K专区",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "LG_souju",
       "name": "搜剧",
       "type": 3,
@@ -967,6 +977,16 @@
       "name": "茶杯狐",
       "type": 3,
       "api": "csp_ChaBeiHu",
+      "group": "综合影视",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "LG_daishu",
+      "name": "龍哥┃袋鼠影视",
+      "type": 3,
+      "api": "csp_DaiShu",
       "group": "综合影视",
       "searchable": 1,
       "quickSearch": 1,
