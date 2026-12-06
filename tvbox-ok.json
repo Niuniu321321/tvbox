@@ -993,6 +993,14 @@
       "filterable": 1
     }
   ],
+  "lives": [
+    {
+      "name": "FreeTV",
+      "type": 0,
+      "url": "https://freetv.us.ci/live.m3u",
+      "epg": "https://epg.112114.xyz/pp.xml"
+    }
+  ],
   "parses": [
     {
       "name": "解析聚合",
